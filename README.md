@@ -32,9 +32,7 @@ part of a visual together.
   &nbsp;·&nbsp;
   <a href="https://symbology.onrender.com/login.html">Open the web app</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/hantaoZhangrichard/symbology-downloads/releases/download/v0.1.5/Symbology-0.1.5-arm64.dmg">Download for macOS</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/hantaoZhangrichard/symbology-downloads/releases/download/v0.1.5/Symbology-Setup-0.1.5-x64.exe">Download for Windows</a>
+  <a href="https://github.com/hantaoZhangrichard/symbology-downloads#download">Download for macOS and Windows</a>
 </p>
 
 Describe what you want, refine every shape directly on the canvas, and export
